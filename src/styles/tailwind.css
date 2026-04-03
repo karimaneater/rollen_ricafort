@@ -1,0 +1,19 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+/* GPU Acceleration for smooth animations */
+@layer base {
+  * {
+    @apply will-change-auto;
+  }
+
+  /* Optimize motion elements for GPU rendering */
+  [data-framer-motion-visible] {
+    @apply will-change-transform;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+}
