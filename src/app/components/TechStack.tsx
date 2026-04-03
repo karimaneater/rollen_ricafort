@@ -48,13 +48,13 @@ export function TechStack() {
       title: 'Databases',
       icon: <Database className="w-8 h-8" />,
       color: 'from-green-500 to-emerald-500',
-      technologies: ['MySQL', 'PostgreSQL', 'NoSQL'],
+      technologies: ['MySQL','MsSQL','PostgreSQL', 'NoSQL','MongoDB', 'SQLite', 'Supabase'],
     },
     {
       title: 'Tools & Others',
       icon: <Code className="w-8 h-8" />,
       color: 'from-purple-500 to-pink-500',
-      technologies: ['Git', 'Salesforce', 'Jira', 'WordPress', 'VS Code', 'Antigravity', 'Laragon', 'FileZilla', 'Figma','SDLC'],
+      technologies: ['Git', 'Salesforce', 'Jira', 'WordPress', 'VS Code', 'Antigravity', 'Laragon', 'FileZilla', 'Figma','SDLC','CPanel','Active Directory','Microsoft 365', 'Google Workspace', 'Linux', 'Windows', 'MacOS'],
     },
   ];
 
